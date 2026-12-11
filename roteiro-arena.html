@@ -464,7 +464,7 @@
           cell.style.setProperty("--player-color", player.color);
           cell.setAttribute("aria-label", `${player.name}: ${songName}`);
         } else {
-          cell.textContent = "—";
+          cell.textContent = "";
           cell.setAttribute("aria-label", `${player.name}: ${songName}, sem marcação`);
         }
       });
