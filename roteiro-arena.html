@@ -95,41 +95,8 @@
       .script-input, .obs-input, .song-input { min-height:84px; padding:7px 5px; font-size:12px; }
       .song-name { font-size:13px; }
     }
-  </style>
-</head>
-<body class="min-h-screen text-gray-100">
-  <header id="mainHeader" class="bg-black/80 backdrop-blur-md shadow-lg">
-    <div class="container mx-auto px-4 py-4 header-inner flex flex-col md:flex-row justify-between items-center">
-      <a href="https://villametal.github.io/villametal/roteiro-arena" aria-label="Villa-Metal Arena - início">
-        <img src="Logo_Villa-Metal Arena transparent.png" alt="Logo da Villa-Metal" class="header-logo w-36 md:w-52">
-      </a>
-      <nav aria-label="Navegação principal">
-        <ul class="flex flex-wrap justify-center gap-2 md:gap-3 text-sm md:text-base">
-          <li><button type="button" aria-label="Agenda de Ensaios" title="Agenda de Ensaios" class="menu-action px-3 py-2 rounded-md hover:bg-gray-800 transition" data-open-modal="agenda-modal"><i class="fas fa-calendar-alt mr-2 text-red-500" aria-hidden="true"></i><span class="nav-label">Agenda de Ensaios</span></button></li>
-          <li><button type="button" aria-label="Mapa de Palco" title="Mapa de Palco" class="menu-action px-3 py-2 rounded-md hover:bg-gray-800 transition" data-open-modal="mapa-modal"><i class="fas fa-map-marked-alt mr-2 text-red-500" aria-hidden="true"></i><span class="nav-label">Mapa de Palco</span></button></li>
-          <li><button type="button" aria-label="Rider Técnico" title="Rider Técnico" class="menu-action px-3 py-2 rounded-md hover:bg-gray-800 transition" data-open-modal="rider-modal"><i class="fas fa-sliders-h mr-2 text-red-500" aria-hidden="true"></i><span class="nav-label">Rider Técnico</span></button></li>
-        </ul>
-      </nav>
-      <section id="auth-section" aria-label="Acesso administrativo" class="mt-3 md:mt-0">
-        <button id="mobile-auth-toggle" class="mobile-auth-toggle px-3 py-2 bg-indigo-600 hover:bg-indigo-700 rounded-md" type="button" aria-controls="login-form" aria-expanded="false" aria-label="Abrir login de administrador" title="Login de administrador"><i class="fas fa-user-lock" aria-hidden="true"></i></button>
-        <form id="login-form" class="flex flex-col sm:flex-row gap-2 items-center">
-          <span class="text-sm text-center">Login de Administrador</span>
-          <input id="email" class="login-input" type="email" autocomplete="username" placeholder="Email" aria-label="Email" required>
-          <input id="password" class="login-input" type="password" autocomplete="current-password" placeholder="Senha" aria-label="Senha" required>
-          <button id="btn-login" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 rounded-md font-semibold" type="submit">Entrar</button>
-        </form>
-        <div id="admin-panel" class="hidden items-center gap-3">
-          <span id="admin-email" class="text-sm"></span>
-          <button id="btn-logout" class="px-4 py-2 bg-red-600 hover:bg-red-700 rounded-md" type="button">Sair</button>
-        </div>
-      </section>
-    </div>
-  </header>
 
-  <main class="container mx-auto px-3 md:px-6 py-8 md:py-10">
-
-<style>
-  #timeline-arena,
+    #timeline-arena,
   #timeline-arena * {
     box-sizing: border-box;
   }
@@ -295,7 +262,44 @@
       min-width: 1200px;
     }
   }
-</style>
+  </style>
+</head>
+<body class="min-h-screen text-gray-100">
+  <header id="mainHeader" class="bg-black/80 backdrop-blur-md shadow-lg">
+    <div class="container mx-auto px-4 py-4 header-inner flex flex-col md:flex-row justify-between items-center">
+      <a href="https://villametal.github.io/villametal/roteiro-arena" aria-label="Villa-Metal Arena - início">
+        <img src="Logo_Villa-Metal Arena transparent.png" alt="Logo da Villa-Metal" class="header-logo w-36 md:w-52">
+      </a>
+      <nav aria-label="Navegação principal">
+        <ul class="flex flex-wrap justify-center gap-2 md:gap-3 text-sm md:text-base">
+          <li><button type="button" aria-label="Agenda de Ensaios" title="Agenda de Ensaios" class="menu-action px-3 py-2 rounded-md hover:bg-gray-800 transition" data-open-modal="agenda-modal"><i class="fas fa-calendar-alt mr-2 text-red-500" aria-hidden="true"></i><span class="nav-label">Agenda de Ensaios</span></button></li>
+          <li><button type="button" aria-label="Mapa de Palco" title="Mapa de Palco" class="menu-action px-3 py-2 rounded-md hover:bg-gray-800 transition" data-open-modal="mapa-modal"><i class="fas fa-map-marked-alt mr-2 text-red-500" aria-hidden="true"></i><span class="nav-label">Mapa de Palco</span></button></li>
+          <li><button type="button" aria-label="Rider Técnico" title="Rider Técnico" class="menu-action px-3 py-2 rounded-md hover:bg-gray-800 transition" data-open-modal="rider-modal"><i class="fas fa-sliders-h mr-2 text-red-500" aria-hidden="true"></i><span class="nav-label">Rider Técnico</span></button></li>
+        </ul>
+      </nav>
+      <section id="auth-section" aria-label="Acesso administrativo" class="mt-3 md:mt-0">
+        <button id="mobile-auth-toggle" class="mobile-auth-toggle px-3 py-2 bg-indigo-600 hover:bg-indigo-700 rounded-md" type="button" aria-controls="login-form" aria-expanded="false" aria-label="Abrir login de administrador" title="Login de administrador"><i class="fas fa-user-lock" aria-hidden="true"></i></button>
+        <form id="login-form" class="flex flex-col sm:flex-row gap-2 items-center">
+          <span class="text-sm text-center">Login de Administrador</span>
+          <input id="email" class="login-input" type="email" autocomplete="username" placeholder="Email" aria-label="Email" required>
+          <input id="password" class="login-input" type="password" autocomplete="current-password" placeholder="Senha" aria-label="Senha" required>
+          <button id="btn-login" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 rounded-md font-semibold" type="submit">Entrar</button>
+        </form>
+        <div id="admin-panel" class="hidden items-center gap-3">
+          <span id="admin-email" class="text-sm"></span>
+          <button id="btn-logout" class="px-4 py-2 bg-red-600 hover:bg-red-700 rounded-md" type="button">Sair</button>
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-3 md:px-6 py-8 md:py-10">
+
+    <div class="text-center mb-6 md:mb-10">
+      <h1 class="text-3xl md:text-4xl font-bold bg-gradient-to-r from-red-300 to-yellow-200 bg-clip-text text-transparent">Passagem de som das 14h às 17h <br>Início do show às 18h30</h1>
+      <p class="text-gray-400 mt-2"></p>
+    </div>
+
 
 <section id="timeline-arena" aria-labelledby="ta-title">
   <div class="ta-container">
@@ -349,7 +353,7 @@
         name: "THIAGO",
         color: "#ED7D31",
         ranges: [[4, 4], [6, 8]]
-      },
+      },      
       {
         name: "ARIANA",
         color: "#4000A0",
