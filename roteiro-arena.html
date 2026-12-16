@@ -557,7 +557,7 @@
     const mainHeader = document.getElementById("mainHeader");
     const authSection = document.getElementById("auth-section");
     const mobileAuthToggle = document.getElementById("mobile-auth-toggle");
-    const syncHeaderScroll = () => mainHeader.classList.toggle("header-scrolled", window.scrollY > 50);
+    const syncHeaderScroll = () => mainHeader.classList.toggle("header-scrolled", window.scrollY > 0);
     window.addEventListener("scroll", syncHeaderScroll, { passive: true });
     syncHeaderScroll();
     mobileAuthToggle.addEventListener("click", () => {
